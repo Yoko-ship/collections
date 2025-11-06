@@ -1,0 +1,125 @@
+.collection-container{
+    margin-left: 15%;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+}
+.info h2{
+    color: white;
+    font-size: 2rem;
+    text-align: center;
+}
+.categories{
+    margin: 2rem 0;
+    display: flex;
+    justify-content: center;
+}
+.categories button{
+    margin-left: 1rem;
+    padding: 0.8rem;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(44, 44, 44);
+    color: white;
+    cursor: pointer;
+}
+.categories  a{
+    text-decoration: none;
+    color: white;
+    margin-left: 1rem;
+    padding: 0.8rem;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(44, 44, 44);
+    color: white;
+    cursor: pointer;
+}
+
+.collection-container form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 80vh;
+    justify-content: center;
+    width: 100%;
+}
+.collection-container form label{
+    color: white;
+    margin-top: 0.5rem;
+    font-size: 1.5rem;
+}
+.collection-container form input,.collection-container form select{
+    width: 50%;
+    padding: 0.6rem;
+    outline: none;
+    border: 1px solid rgb(56, 56, 56);
+    border-radius: 10px;
+    font-size: 1.5rem;
+    background-color: rgb(56, 56, 56);
+    color: white;
+}
+
+.collection-container form button{
+    width: 50%;
+    margin: 2rem 0;
+    padding: 0.8rem;
+    font-size: 1.5rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    outline: none;
+    background-color: rgb(56,56,56);
+    color: white;
+}
+
+.success-error{
+    margin-top: 1rem;
+    font-size: 1.5rem;
+}
+.success{
+    color: green;
+}
+.error{
+    color: red;
+}
+
+.movies{
+    margin-left: 2rem;
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+}
+
+.movie-container{
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+.index {
+    display: flex;
+    align-items: center;
+}
+.movie-image{
+    margin: 1rem 0;
+
+}
+.movie-text{
+    width: 30%;
+    font-size: 2rem;
+}
+.movie-image img{
+    width: 300px;
+    height: 400px;
+    object-fit: cover;
+    margin: 1.2rem auto;
+}
+.movie-rating{
+    font-size: 1.8rem;
+}
+.del-btn{
+    border: none;
+    background-color: red;
+    color: white;
+    padding: 0.8rem;
+    border-radius: 10px;
+    cursor: pointer;
+}
