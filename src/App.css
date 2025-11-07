@@ -3,7 +3,7 @@ aside{
     top: 0;
     left: 0;
     width: 15%;
-    height: 100vh;
+    height: 100%;
     background-color: rgb(30, 30, 30);
 }
 aside ul{
@@ -54,4 +54,32 @@ aside ul li a{
 }
 .text-info p{
     margin: 2rem 0;
+}
+
+
+@media screen and (min-width:700px ) and (max-width:1200px) {
+    .text-info{
+        font-size: 1.5rem;
+    }
+}
+
+
+@media screen and (max-width:700px) {
+    .text-info{
+        font-size: 1rem;
+    }
+
+    aside{
+        width: 20%;
+    }
+    aside ul li{
+        font-size: 1rem;
+    }
+    
+    
+    .main-container{
+        margin-left: 20%;
+    }
+    
+    
 }

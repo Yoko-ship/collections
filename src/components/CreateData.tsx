@@ -23,7 +23,6 @@ function CreateData() {
     body:JSON.stringify(informations)
   })
   const data = await response.json()
-  console.log(data)
   if(data.success){
     setSuccess(data.success)
     setError("")
@@ -49,8 +48,8 @@ function CreateData() {
                 <option value='movies'>Фильм/Сериал</option>
                 <option value='games'>Игры</option>
             </select>
-            <label>Ссылка на изображение</label>
-            <input type="text" name="image" required/>
+            <label>Ссылка</label>
+            <input type="text" name="image" required placeholder="изображение"/>
             <button>Создать</button>
 
             <div className="success-error">

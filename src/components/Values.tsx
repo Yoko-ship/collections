@@ -48,10 +48,9 @@ function Values() {
   const delHandler = async(id:number)=>{
     const filteredElements = data?.filter((value) => value.id !== id)
     setData(filteredElements)
-    const response = await fetch(`http://localhost:3000/values/${id}`,{
+    await fetch(`http://localhost:3000/values/${id}`,{
       method:"GET",
     })
-    const value = await response.json()
   }
 
   return (
